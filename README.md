@@ -1,14 +1,27 @@
-# **🚀 End-to-End CI/CD Pipeline for Node.js App Deployment on EKS using GitHub Actions**  
+# **🚀 End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions**  
 
 ![eksbanner](https://imgur.com/h87KAuY.png)
 
 ---
 
-![CI/CD Pipeline](https://imgur.com/Ctznv2m.png)  
+![CI/CD Pipeline](https://imgur.com/Ctznv2m.png)
+
+## **📚 About the Application**
+
+This project deploys a **DevOps Wiki** - a comprehensive knowledge base covering DevOps practices, tools, and workflows. The wiki includes articles on:
+
+- Kubernetes fundamentals and best practices
+- CI/CD pipeline design and implementation
+- Docker containerization strategies
+- Terraform infrastructure as code
+- Monitoring and observability
+- GitOps workflows
+
+The application is built with Node.js and demonstrates a complete CI/CD pipeline with automated testing, security scanning, and multi-environment deployment to AWS EKS.  
 
 ## **📌 Table of Contents**  
 
-- [**🚀 End-to-End CI/CD Pipeline for Node.js App Deployment on EKS using GitHub Actions**](#-end-to-end-cicd-pipeline-for-nodejs-app-deployment-on-eks-using-github-actions)
+- [**🚀 End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions**](#-end-to-end-cicd-pipeline-for-devops-wiki-deployment-on-eks-using-github-actions)
   - [**📌 Table of Contents**](#-table-of-contents)
   - [**📂 Repository Structure**](#-repository-structure)
   - [**🔧 Prerequisites**](#-prerequisites)
@@ -41,8 +54,10 @@ The repository is structured for **modularity and maintainability**:
 │   └── cd.yml                 # Continuous Deployment pipeline
 │
 ├── 📂 app                     # Application source code  
-│   ├── app.py                 # Python application logic (Flask)  
-│   ├── calculator.js          # Business logic for calculations  
+│   ├── app.py                 # Python Flask wiki application  
+│   ├── wiki.js                # Wiki module with articles and rendering logic  
+│   ├── wiki.test.js           # Unit tests for wiki functionality  
+│   ├── calculator.js          # Legacy module (kept for backward compatibility)  
 │   ├── calculator.test.js     # Unit tests for calculator functions  
 │   ├── Dockerfile             # Optimized Dockerfile for Node.js app  
 │   ├── Dockerfile-python      # Dockerfile for Python Flask version  
@@ -160,7 +175,8 @@ docker-compose up --build
 # Access the application
 # Web UI: http://localhost:80
 # Health Check: http://localhost:80/health
-# API: POST http://localhost:80/api/calculate
+# API: GET http://localhost:80/api/articles
+# Search: http://localhost:80/search?q=kubernetes
 ```
 
 ### **Option 2: Local Node.js Development**
