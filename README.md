@@ -290,6 +290,3 @@ Every infrastructure change must be made via a **Git commit**.
 ✅ **Metrics Monitoring** – Tracked using **Prometheus & Grafana**.  
 
 ---
-ject updates? Follow me on my blogs and social channels!  
-
-![Follow Me](https://imgur.com/2j7GSPs.png)
