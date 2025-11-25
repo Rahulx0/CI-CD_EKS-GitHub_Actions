@@ -1,4 +1,4 @@
-# **🚀 End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions**  
+# End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions  
 
 ![eksbanner](https://imgur.com/h87KAuY.png)
 
@@ -19,27 +19,26 @@ This project deploys a **DevOps Wiki** - a comprehensive knowledge base covering
 
 The application is built with Node.js and demonstrates a complete CI/CD pipeline with automated testing, security scanning, and multi-environment deployment to AWS EKS.  
 
-## **📌 Table of Contents**  
+## Table of Contents
 
-- [**🚀 End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions**](#-end-to-end-cicd-pipeline-for-devops-wiki-deployment-on-eks-using-github-actions)
-  - [**📌 Table of Contents**](#-table-of-contents)
-  - [**📂 Repository Structure**](#-repository-structure)
-  - [**🔧 Prerequisites**](#-prerequisites)
-  - [**⚙️ CI/CD Workflow**](#️-cicd-workflow)
-    - [**🔨 Build Job**](#-build-job)
-    - [**🚀 Deployment Job**](#-deployment-job)
-  - [**🏗️ Infrastructure Details**](#️-infrastructure-details)
-  - [**📦 Application Deployment Strategy**](#-application-deployment-strategy)
-  - [**🔄 GitOps Principles**](#-gitops-principles)
-  - [**🔒 Security Best Practices**](#-security-best-practices)
-  - [**📢 Notifications \& Alerts**](#-notifications--alerts)
-  - [**📊 Monitoring \& Logging**](#-monitoring--logging)
-  - [**📜 Contributing**](#-contributing)
-  - [**⭐ Support \& Author**](#-support--author)
-  - [**⭐ Hit the Star!**](#-hit-the-star)
-  - [🛠️ **Author \& Community**](#️-author--community)
-  - [📧 **Let's Connect!**](#-lets-connect)
-  - [📢 **Stay Updated!**](#-stay-updated)
+- [End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions](#end-to-end-cicd-pipeline-for-devops-wiki-deployment-on-eks-using-github-actions)
+  - [Table of Contents](#table-of-contents)
+  - [About the Application](#about-the-application)
+  - [Repository Structure](#repository-structure)
+  - [Prerequisites](#prerequisites)
+  - [Getting Started](#getting-started)
+  - [CI/CD Workflow](#cicd-workflow)
+    - [Build Job](#build-job)
+    - [Deployment Job](#deployment-job)
+  - [Infrastructure Details](#infrastructure-details)
+  - [Application Deployment Strategy](#application-deployment-strategy)
+  - [GitOps Principles](#gitops-principles)
+  - [Security Best Practices](#security-best-practices)
+  - [Notifications & Alerts](#notifications--alerts)
+  - [Monitoring & Logging](#monitoring--logging)
+  - [Contributing](#contributing)
+  - [Support & Author](#support--author)
+  - [Author & Community](#author--community)
 
 ---
 
