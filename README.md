@@ -1,6 +1,5 @@
 # End-to-End CI/CD Pipeline for DevOps Wiki Deployment on EKS using GitHub Actions  
 
-![eksbanner](https://imgur.com/h87KAuY.png)
 
 ---
 
@@ -160,43 +159,6 @@ Before you proceed, ensure you have the following installed:
 
 ---
 
-## **🏃‍♂️ Quick Start (Local Development)**  
-
-### **Option 1: Docker Compose (Recommended)**
-```bash
-# Clone the repository
-git clone https://github.com/NotHarshhaa/CI-CD_EKS-GitHub_Actions.git
-cd CI-CD_EKS-GitHub_Actions
-
-# Start the application with Docker Compose
-docker-compose up --build
-
-# Access the application
-# Web UI: http://localhost:80
-# Health Check: http://localhost:80/health
-# API: GET http://localhost:80/api/articles
-# Search: http://localhost:80/search?q=kubernetes
-```
-
-### **Option 2: Local Node.js Development**
-```bash
-# Navigate to app directory
-cd app
-
-# Install dependencies
-npm install
-
-# Run in development mode
-npm run dev
-
-# Run tests
-npm test
-
-# Run linting
-npm run lint
-```
-
----
 
 ## **⚙️ CI/CD Workflow**  
 
@@ -328,43 +290,6 @@ Every infrastructure change must be made via a **Git commit**.
 ✅ **Metrics Monitoring** – Tracked using **Prometheus & Grafana**.  
 
 ---
-
-## **📜 Contributing**  
-
-Want to contribute? Here’s how:  
-
-1. **Fork the repository** & create a new branch.  
-2. Make your changes and **commit with a descriptive message**.  
-3. Open a **Pull Request (PR)** for review.  
-
----
-
-## **⭐ Support & Author**  
-
-## **⭐ Hit the Star!**  
-
-If you find this repository helpful and plan to use it for learning, please consider giving it a star ⭐. Your support motivates me to keep improving and adding more valuable content! 🚀  
-
----
-
-## 🛠️ **Author & Community**  
-
-This project is crafted with passion by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.  
-
-I’d love to hear your feedback! Feel free to open an issue, suggest improvements, or just drop by for a discussion. Let’s build a strong DevOps community together!  
-
----
-
-## 📧 **Let's Connect!**  
-
-Stay connected and explore more DevOps content with me:  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshhaa-vardhan-reddy)  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NotHarshhaa)  [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/prodevopsguy)  [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/notharshhaa)  [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@prodevopsguy)  
-
----
-
-## 📢 **Stay Updated!**  
-
-Want to stay up to date with the latest DevOps trends, best practices, and project updates? Follow me on my blogs and social channels!  
+ject updates? Follow me on my blogs and social channels!  
 
 ![Follow Me](https://imgur.com/2j7GSPs.png)
